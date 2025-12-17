@@ -104,7 +104,7 @@ const indexHTML = `
                 if (reconnectAttempts < maxReconnectAttempts) {
                     reconnectAttempts++;
                     const delay = Math.min(1000 * Math.pow(1.5, reconnectAttempts), 10000);
-                    addMessage('Reconnecting in ' + Math.round(delay/1000) + 's (attempt + ' reconnectAttempts + ')', 'sent');
+                    addMessage('Reconnecting in ' + Math.round(delay/1000) + 's (attempt ' + reconnectAttempts + ')', 'sent');
                     setTimeout(connect, delay);
                 }
             };
